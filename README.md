@@ -31,7 +31,7 @@
 
 | Workflow Project | Proof | Purpose | Stack | Status |
 |---|---|---|---|---|
-| [**Elastic Security — Multi-Node SIEM & Fleet Server Deployment**](https://github.com/EvanHYearwood/nmg-identity-automation) | Deployed a 3-node Elasticsearch cluster, configured TLS certificates for Elasticsearch, Kibana and Fleet Server, and validated GREEN cluster health and Fleet Server HEALTHY status.	|Enterprise SIEM Infrastructure · Secure Communications · TLS Configuration · Fleet Server Integration · Service Authentication · Cluster Administration| Elasticsearch · Kibana · Elastic Agent · Fleet Server · Docker · Docker Compose · PowerShell · OpenSSL · TLS/SSL · Certificate Management · Service Authentication | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
+| [**Elastic Security — Multi-Node SIEM & Fleet Server Deployment**](ELASTIC_LABS/Complete_Elastic_Lab/Elastic stack Secure Lab -Notes.md) | Deployed a 3-node Elasticsearch cluster, configured TLS certificates for Elasticsearch, Kibana and Fleet Server, and validated GREEN cluster health and Fleet Server HEALTHY status.	|Enterprise SIEM Infrastructure · Secure Communications · TLS Configuration · Fleet Server Integration · Service Authentication · Cluster Administration| Elasticsearch · Kibana · Elastic Agent · Fleet Server · Docker · Docker Compose · PowerShell · OpenSSL · TLS/SSL · Certificate Management · Service Authentication | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
 
 
 

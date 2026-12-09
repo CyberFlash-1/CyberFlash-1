@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/badge/STATUS-ACTIVE-00FFFF?style=for-the-badge&labelColor=050A0F"/>
 <img src="https://komarev.com/ghpvc/?username=Cyberflash-1&style=for-the-badge&color=00FFFF&labelColor=050A0F"/>
   <p align="center">
-  <a href=https://www.linkedin.com/in/khadijah-w-44bb48238">
+  <a href=“https://www.linkedin.com/in/khadijah-w-44bb48238">
     <img src="https://img.shields.io/badge/LinkedIn-Khadijah--W-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
 </p>

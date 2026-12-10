@@ -11,15 +11,8 @@
 </p>
 </div>
 
-> **Portfolio Note**
->
-> The projects featured in this portfolio represent a combination of practical implementations, enterprise-oriented security workflows, and simulated environments developed as part of ongoing technical development and preparation for real-world enterprise deployments.
->  
-> Some projects are based on technologies, processes, and operational practices utilized in enterprise environments, while others are intentionally designed to simulate live enterprise scenarios, providing a practical environment to develop, test, and refine technical skills before transitioning solutions and workflows into production environments.  
->  
-> Areas of focus include identity lifecycle management, RBAC design, access governance, privileged access management, SIEM engineering, threat detection, vulnerability management, and integrations across platforms such as Active Directory, Okta, Microsoft Entra ID, Splunk, and Elastic Security.
->
-> The objective is to demonstrate the ability to design, implement, automate, investigate, and manage security solutions while developing the technical knowledge and operational experience required to support complex enterprise environments.
+> **About this portfolio**
+Hands-on security engineering projects across SIEM, identity and access management, threat detection and vulnerability management, using Splunk, Elastic Security, Microsoft Entra ID, Okta and Active Directory. These are lab and simulated enterprise environments, built to design, automate and troubleshoot realistic workflows.
 
 
 <div align="center">
@@ -31,7 +24,7 @@
 
 | Workflow Project | Proof | Purpose | Stack | Status |
 |---|---|---|---|---|
-| [**Elastic Security — Multi-Node SIEM & Fleet Server Deployment**](ELASTIC_LABS/Complete_Elastic_Lab/Elastic stack Secure Lab -Notes.md) | Deployed a 3-node Elasticsearch cluster, configured TLS certificates for Elasticsearch, Kibana and Fleet Server, and validated GREEN cluster health and Fleet Server HEALTHY status.	|Enterprise SIEM Infrastructure · Secure Communications · TLS Configuration · Fleet Server Integration · Service Authentication · Cluster Administration| Elasticsearch · Kibana · Elastic Agent · Fleet Server · Docker · Docker Compose · PowerShell · OpenSSL · TLS/SSL · Certificate Management · Service Authentication | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
+| [**Elastic Security — Multi-Node SIEM & Fleet Server Deployment**](https://github.com/CyberFlash-1/SecEng/blob/main/ELASTIC_LABS/Complete_Elastic_Lab/Elastic%20stack%20Secure%20Lab%20-Notes.md) | Deployed a 3-node Elasticsearch cluster, configured TLS for Elasticsearch, Kibana and Fleet Server, and validated GREEN cluster health and HEALTHY Fleet Server status. | SIEM Infrastructure · Secure Communications · Fleet Integration · Service Authentication · Cluster Administration | Elasticsearch · Kibana · Elastic Agent · Fleet Server · Docker Compose · PowerShell · OpenSSL | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
 
 
 
